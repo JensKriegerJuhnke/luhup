@@ -157,14 +157,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/assignments.hci.uni-hannover.de.ico",
     "slug": "hci-abgaben",
     "status": "down",
-    "uptime": "95.40%",
+    "uptime": "95.36%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "82.38%",
-    "uptimeMonth": "89.59%",
-    "uptimeYear": "95.25%",
+    "uptimeWeek": "81.57%",
+    "uptimeMonth": "89.02%",
+    "uptimeYear": "95.20%",
     "time": 766,
     "timeDay": 0,
-    "timeWeek": 859,
+    "timeWeek": 804,
     "timeMonth": 696,
     "timeYear": 768,
     "dailyMinutesDown": {
@@ -191,7 +191,7 @@
       "2026-11-22": 135,
       "2026-11-23": 473,
       "2026-12-09": 377,
-      "2026-12-16": 655,
+      "2026-12-16": 904,
       "2026-12-15": 954
     }
   },
@@ -200,15 +200,15 @@
     "url": "https://qis.verwaltung.uni-hannover.de",
     "icon": "https://icons.duckduckgo.com/ip3/qis.verwaltung.uni-hannover.de.ico",
     "slug": "qis",
-    "status": "up",
+    "status": "down",
     "uptime": "98.52%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "52.88%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "53.69%",
     "uptimeMonth": "88.05%",
     "uptimeYear": "98.46%",
     "time": 1161,
     "timeDay": 1505,
-    "timeWeek": 3273,
+    "timeWeek": 3655,
     "timeMonth": 1479,
     "timeYear": 1176,
     "dailyMinutesDown": {
@@ -239,7 +239,8 @@
       "2026-12-12": 610,
       "2026-12-11": 717,
       "2026-12-14": 624,
-      "2026-12-13": 965
+      "2026-12-13": 965,
+      "2026-12-16": 0
     }
   },
   {
